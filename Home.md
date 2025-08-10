@@ -1,4 +1,4 @@
-["Build Your Own Redis" Challenge](https://codecrafters.io/challenges/redis)
+## ["Build Your Own Redis" Challenge](https://codecrafters.io/challenges/redis)
 # Passing the first stage
 
 The entry point for your Redis implementation is in `app/main.go`. Study and
@@ -20,3 +20,10 @@ Note: This section is for stages 2 and beyond.
    `app/main.go`.
 1. Commit your changes and run `git push origin master` to submit your solution
    to CodeCrafters. Test output will be streamed to your terminal.
+
+
+## [Todo](https://app.codecrafters.io/roadmap/challenge-extensions?course=redis)
+
+
+
+
