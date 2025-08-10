@@ -1,0 +1,6 @@
+- benchmarks
+- tests
+- yeeKV-operator
+  - AKS
+- yeeKV-client
+  - communicate with Kubernetes API + Resp protocol
