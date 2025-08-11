@@ -1,3 +1,6 @@
+## Features
+- [todo](https://app.codecrafters.io/roadmap/challenge-extensions?course=redis)
+
 ## Analysis
 - go test benchmark (`執行時間、次數、記憶體分配`)
 - go pprof (`CPU使用率、記憶體配置、阻塞、GC 等多種分析`)
