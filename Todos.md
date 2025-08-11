@@ -14,3 +14,7 @@
 ## Client SDK
 - yeeKV-client
   - communicate with Kubernetes API + Resp protocol
+
+
+## Distributed KV Store
+- [py-distributed-kv](https://github.com/ShahriyarR/py-distributed-kv)
