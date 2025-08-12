@@ -9,7 +9,7 @@
 - CI/CD
 
 ## Kubernetes Operator
-- yeeKV-operator
+- yeeKV-kubernetes-operator
   - AKS
   - operator 限制在一定的數量pod (1個worker node)
   - 確保user 每次連線是相同的pod，dns
