@@ -4,6 +4,7 @@
 ## Analysis
 - go test benchmark (`執行時間、次數、記憶體分配`)
 - go pprof (`CPU使用率、記憶體配置、阻塞、GC 等多種分析`)
+- 與 Redis 效能比較 ? ([X post](https://twitter.com/0xFFA4/status/1980542345574511034))
 
 ## Tests
 - CI/CD
